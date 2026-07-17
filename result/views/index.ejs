@@ -1,0 +1,6 @@
+<h1>Voting Results</h1>
+<ul>
+  <% results.forEach(r => { %>
+    <li><%= r.option %>: <%= r.count %></li>
+  <% }) %>
+</ul>
